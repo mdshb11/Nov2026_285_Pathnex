@@ -6,3 +6,5 @@ Terraform AWS EC2 task
 Kubernetes YAML task
 Shell scripting task
 Full example code 
+Git commands
+Docker commands
